@@ -1,11 +1,11 @@
 // Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
-import { getFirestore } from '@firebase/firestore'
+import { getFirestore } from "@firebase/firestore";
 
 // Epic Threat Model's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyC1ygKpFN3XDPfhW3JRinUvLuMV_gn_qyo",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "simple-threat-model.firebaseapp.com",
   projectId: "simple-threat-model",
   storageBucket: "simple-threat-model.appspot.com",
@@ -16,4 +16,4 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
-export const db = getFirestore(app)
+export const db = getFirestore(app);
